@@ -10,4 +10,4 @@
 
 ## Code Example
 The source code for the sample code is at 
-the "Example Code" file in this repository.
+the "ExampleCode" file in this repository.
