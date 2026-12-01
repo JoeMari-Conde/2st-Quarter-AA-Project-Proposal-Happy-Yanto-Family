@@ -1,13 +1,13 @@
-(TITLE PLACEHOLDER)
+#(TITLE PLACEHOLDER)
 
-# Problem
+## Problem
 
-# Program Objective
+## Program Objective
 
-# Program Thought Process 
+## Program Thought Process 
 
-# Pesudocode of Program
+## Pesudocode of Program
 
-# Code Example
+## Code Example
 The source code for the sample code is at 
 the "Example Code" file in this repository.
