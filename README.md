@@ -1,13 +1,13 @@
 # (TITLE PLACEHOLDER)
 
+## Description 
+
 ## Problem
 
-## Program Objective
+## Features 
 
-## Program Thought Process 
+## Data to be Collected / Stored
 
-## Pesudocode of Program
+## Wireframe of Project
 
-## Code Example
-The source code for the sample code is at 
-the "ExampleCode" file in this repository.
+## Task Schedule and Member Assignments 
