@@ -6,6 +6,8 @@ The Student Task Tracker is an application designed to help students organize an
 
 ## Problem
 
+Many students struggle to manage their school activities because they sometimes forget deadlines or have difficulty keeping track of their assignments. This can lead to late submissions and poor time management. The proposed application aims to address this problem by providing a simple and organized way to record, monitor, and manage school tasks.
+
 ## Features 
 
 ## Data to be Collected / Stored
