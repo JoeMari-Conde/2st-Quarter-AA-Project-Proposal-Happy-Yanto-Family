@@ -11,9 +11,7 @@ Many students struggle to manage their school activities because they sometimes 
 ## Features 
 
 1. List of activities to do 
-2. Set Deadlines/Important Dates
-3. Progress Update
-4. Reminder for beyond deadline/nearly due activities
+2. Constant List of Reminders while Program is Running
 
 ## Data to be Collected / Stored
 
