@@ -19,6 +19,8 @@ Many students struggle to manage their school activities because they sometimes 
 
 ## Wireframe of Project
 
+The flowchart is not syntax accurate. It is only meant for the vizualization of the program.
+
 <img width="720" height="645" alt="6700" src="https://github.com/user-attachments/assets/559cc0d1-6d37-4e3f-a034-3249dcd9ebed" /> 
 
 ## Task Schedule and Member Assignments 
