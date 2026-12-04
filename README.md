@@ -16,7 +16,7 @@ Many students struggle to manage their school activities because they sometimes 
 ## Data to be Collected / Stored
 Note: Data collected and stored will only be so while the program is running.
 
-Data Collected:
+Data Collected:\
 Tasks to Do
 
 Data Stored:
