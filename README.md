@@ -19,7 +19,7 @@ Note: Data collected and stored will only be so while the program is running.
 Data Collected:\
 Tasks to Do
 
-Data Stored:
+Data Stored:\
 Tasks to Do 
 
 ## Wireframe of Project
@@ -35,31 +35,31 @@ The flowchart is not syntax accurate. It is only meant for the vizualization of 
 ### Thursday, December 3, 2026
 ### 8:32 P.M. - 9:24 P.M.
 
-Mr. Preña Commits:
+Mr. Preña Commits:\
 List of Program Features 
 
-Ms. Plazo Commits:
+Ms. Plazo Commits:\
 Program Description 
 Problem Statement 
 
-Mr. Conde Commits:
+Mr. Conde Commits:\
 Wireframe of Program 
 
-Mr. Artibel Commits:
+Mr. Artibel Commits:\
 None this day
 
 ### Friday, December 4, 2026
 ### 10:14 A.M. - 11:07 A.M.
 
-Mr. Artibel Commits:
+Mr. Artibel Commits:\
 List of Data to be Collected/Stored
 Task Schedule and Member Assignments 
 
-Mr. Preña Commits:
+Mr. Preña Commits:\
 None this day
 
-Ms. Plazo Commits:
+Ms. Plazo Commits:\
 None this day
 
-Mr. Conde Commits:
+Mr. Conde Commits:\
 Poslishing of Repository 
