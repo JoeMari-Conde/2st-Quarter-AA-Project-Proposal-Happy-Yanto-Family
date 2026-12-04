@@ -14,6 +14,13 @@ Many students struggle to manage their school activities because they sometimes 
 2. Constant List of Reminders while Program is Running
 
 ## Data to be Collected / Stored
+Note: Data collected and stored will only be so while the program is running.
+
+Data Collected:
+Tasks to Do
+
+Data Stored:
+Tasks to Do 
 
 ## Wireframe of Project
 
